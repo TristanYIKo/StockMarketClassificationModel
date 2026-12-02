@@ -2,7 +2,7 @@
   "model_name": "lightgbm_20d",
   "algorithm": "lightgbm",
   "horizon": "20d",
-  "trained_at": "2026-11-19T14:38:58.264287+00:00",
+  "trained_at": "2026-12-02T03:41:14.790931+00:00",
   "n_features": 97,
   "threshold": 0.25,
   "feature_names": [
@@ -253,24 +253,24 @@
     },
     "test": {
       "split": "test",
-      "n": 1808,
-      "accuracy": 0.5265486725663717,
-      "balanced_accuracy": 0.4682269287553875,
-      "f1_macro": 0.4643719405497596,
-      "roc_auc": 0.45488503273902137,
-      "log_loss": 0.9154377546312766,
-      "brier": 0.3456460807702241,
-      "up_rate_pred": 0.7029867256637168,
+      "n": 1840,
+      "accuracy": 0.5173913043478261,
+      "balanced_accuracy": 0.46225339630430584,
+      "f1_macro": 0.4564731430031296,
+      "roc_auc": 0.437936097339893,
+      "log_loss": 0.9139021354782118,
+      "brier": 0.3451157394814162,
+      "up_rate_pred": 0.7081521739130435,
       "threshold": 0.25,
-      "always_up": 0.6377212389380531,
-      "majority_class": 0.6377212389380531,
+      "always_up": 0.6266304347826087,
+      "majority_class": 0.6266304347826087,
       "majority_label": 1.0,
-      "eval_up_rate": 0.6377212389380531,
-      "edge_vs_majority": -0.11117256637168138,
+      "eval_up_rate": 0.6266304347826087,
+      "edge_vs_majority": -0.10923913043478262,
       "confusion_matrix": [
         [
           168,
-          487
+          519
         ],
         [
           369,

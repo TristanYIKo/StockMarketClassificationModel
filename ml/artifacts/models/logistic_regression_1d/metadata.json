@@ -2,7 +2,7 @@
   "model_name": "logistic_regression_1d",
   "algorithm": "logistic_regression",
   "horizon": "1d",
-  "trained_at": "2026-11-19T14:18:04.078595+00:00",
+  "trained_at": "2026-12-02T03:20:24.685055+00:00",
   "n_features": 103,
   "threshold": 0.52,
   "feature_names": [
@@ -259,28 +259,28 @@
     },
     "test": {
       "split": "test",
-      "n": 1884,
-      "accuracy": 0.517515923566879,
-      "balanced_accuracy": 0.5195840265656844,
-      "f1_macro": 0.5174015777986622,
-      "roc_auc": 0.5196299585251418,
-      "log_loss": 0.6929592259248751,
-      "brier": 0.24986484473501333,
-      "up_rate_pred": 0.47558386411889597,
+      "n": 1916,
+      "accuracy": 0.5193110647181628,
+      "balanced_accuracy": 0.521632203194657,
+      "f1_macro": 0.519229213136005,
+      "roc_auc": 0.5244391803341614,
+      "log_loss": 0.6921068581585591,
+      "brier": 0.24944383620538688,
+      "up_rate_pred": 0.47286012526096033,
       "threshold": 0.52,
-      "always_up": 0.5398089171974523,
-      "majority_class": 0.5398089171974523,
+      "always_up": 0.5401878914405011,
+      "majority_class": 0.5401878914405011,
       "majority_label": 1.0,
-      "eval_up_rate": 0.5398089171974523,
-      "edge_vs_majority": -0.022292993630573243,
+      "eval_up_rate": 0.5401878914405011,
+      "edge_vs_majority": -0.02087682672233826,
       "confusion_matrix": [
         [
-          473,
-          394
+          485,
+          396
         ],
         [
-          515,
-          502
+          525,
+          510
         ]
       ]
     }

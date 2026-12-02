@@ -2,7 +2,7 @@
   "model_name": "random_forest_1d",
   "algorithm": "random_forest",
   "horizon": "1d",
-  "trained_at": "2026-11-19T14:18:14.319752+00:00",
+  "trained_at": "2026-12-02T03:20:37.152392+00:00",
   "n_features": 103,
   "threshold": 0.505,
   "feature_names": [
@@ -237,7 +237,7 @@
       "balanced_accuracy": 0.542834680589433,
       "f1_macro": 0.5427456083279115,
       "roc_auc": 0.5136734735017235,
-      "log_loss": 0.6906571150200692,
+      "log_loss": 0.6906571150200693,
       "brier": 0.24875763119555444,
       "up_rate_pred": 0.5926294820717132,
       "threshold": 0.505,
@@ -259,28 +259,28 @@
     },
     "test": {
       "split": "test",
-      "n": 1884,
-      "accuracy": 0.5132696390658175,
-      "balanced_accuracy": 0.5046782551299194,
-      "f1_macro": 0.5023561080361734,
-      "roc_auc": 0.504827392232849,
-      "log_loss": 0.6929501445776981,
-      "brier": 0.24989933489005978,
-      "up_rate_pred": 0.60828025477707,
+      "n": 1916,
+      "accuracy": 0.5120041753653445,
+      "balanced_accuracy": 0.5031310489288083,
+      "f1_macro": 0.5006431992997978,
+      "roc_auc": 0.502673181003142,
+      "log_loss": 0.6930267056267863,
+      "brier": 0.2499375706906917,
+      "up_rate_pred": 0.6106471816283925,
       "threshold": 0.505,
-      "always_up": 0.5398089171974523,
-      "majority_class": 0.5398089171974523,
+      "always_up": 0.5401878914405011,
+      "majority_class": 0.5401878914405011,
       "majority_label": 1.0,
-      "eval_up_rate": 0.5398089171974523,
-      "edge_vs_majority": -0.026539278131634814,
+      "eval_up_rate": 0.5401878914405011,
+      "edge_vs_majority": -0.028183716075156573,
       "confusion_matrix": [
         [
-          344,
-          523
+          346,
+          535
         ],
         [
-          394,
-          623
+          400,
+          635
         ]
       ]
     }

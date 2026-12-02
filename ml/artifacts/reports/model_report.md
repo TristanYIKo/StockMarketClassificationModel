@@ -1,6 +1,6 @@
 # Multi-Horizon Direction Model Report
 
-Generated: 2026-11-19 14:50 UTC
+Generated: 2026-12-02 03:54 UTC
 
 Binary UP/DOWN classification.
 
@@ -27,66 +27,66 @@ training data ended, is in `reports/<h>/walk_forward.csv`.
 
 ## 1D horizon
 
-Independent events (overlapping windows and four correlated ETFs collapsed): **train 5784, val 251, test 471**. Validation spans 252 sessions to hold a comparable number of events at this horizon.
+Independent events (overlapping windows and four correlated ETFs collapsed): **train 5784, val 251, test 479**. Validation spans 252 sessions to hold a comparable number of events at this horizon.
 
 | Model | Thresh | Test acc | vs baseline | Test bal-acc | Calls UP | Test AUC |
 |---|---|---|---|---|---|---|
-| logistic_regression **(selected)** | 0.520 | 0.5175 | -0.0223 | 0.5196 | 47.6% | 0.5196 |
-| random_forest | 0.505 | 0.5133 | -0.0265 | 0.5047 | 60.8% | 0.5048 |
-| lightgbm | 0.515 | 0.4761 | -0.0637 | 0.4818 | 42.7% | 0.4851 |
-| xgboost | 0.505 | 0.4713 | -0.0685 | 0.4780 | 41.5% | 0.4788 |
+| logistic_regression **(selected)** | 0.520 | 0.5193 | -0.0209 | 0.5216 | 47.3% | 0.5244 |
+| random_forest | 0.505 | 0.5120 | -0.0282 | 0.5031 | 61.1% | 0.5027 |
+| lightgbm | 0.515 | 0.4755 | -0.0647 | 0.4807 | 43.3% | 0.4866 |
+| xgboost | 0.505 | 0.4718 | -0.0684 | 0.4780 | 42.1% | 0.4797 |
 
-Test baseline (majority class): 0.5398 on 1884 rows; actual up-rate 0.5398.
+Test baseline (majority class): 0.5402 on 1916 rows; actual up-rate 0.5402.
 
 **As deployed** (logistic_regression, test period):
 
 | Fit | Test bal-acc | Test AUC | Calls UP | Independent events |
 |---|---|---|---|---|
-| Frozen, trained through 2024-01-01 | 0.5196 | 0.5196 | 47.6% | 471 |
-| Refit daily (471 separate models) | 0.5028 | 0.5045 | 44.5% | 471 |
+| Frozen, trained through 2024-01-01 | 0.5216 | 0.5244 | 47.3% | 479 |
+| Refit daily (479 separate models) | 0.5061 | 0.5098 | 44.4% | 479 |
 
-Up-rate over these days: 0.540. Days where all four ETF calls were right: 25.1%; all four wrong: 25.9% -- the four move together, so a day is closer to one event than four.
+Up-rate over these days: 0.540. Days where all four ETF calls were right: 25.5%; all four wrong: 25.7% -- the four move together, so a day is closer to one event than four.
 
 ## 5D horizon
 
-Independent events (overlapping windows and four correlated ETFs collapsed): **train 1156, val 49, test 93**. Validation spans 252 sessions to hold a comparable number of events at this horizon.
+Independent events (overlapping windows and four correlated ETFs collapsed): **train 1156, val 49, test 95**. Validation spans 252 sessions to hold a comparable number of events at this horizon.
 
 | Model | Thresh | Test acc | vs baseline | Test bal-acc | Calls UP | Test AUC |
 |---|---|---|---|---|---|---|
-| logistic_regression **(selected)** | 0.475 | 0.4732 | -0.0840 | 0.4885 | 36.6% | 0.5165 |
-| random_forest | 0.535 | 0.4732 | -0.0840 | 0.5061 | 21.4% | 0.5225 |
-| lightgbm | 0.520 | 0.5498 | -0.0075 | 0.5282 | 69.2% | 0.5443 |
-| xgboost | 0.510 | 0.5359 | -0.0214 | 0.5138 | 69.4% | 0.5376 |
+| logistic_regression **(selected)** | 0.475 | 0.4758 | -0.0784 | 0.4909 | 35.9% | 0.5215 |
+| random_forest | 0.535 | 0.4800 | -0.0742 | 0.5111 | 21.4% | 0.5318 |
+| lightgbm | 0.520 | 0.5479 | -0.0063 | 0.5270 | 69.6% | 0.5483 |
+| xgboost | 0.510 | 0.5347 | -0.0195 | 0.5135 | 69.7% | 0.5396 |
 
-Test baseline (majority class): 0.5573 on 1868 rows; actual up-rate 0.5573.
+Test baseline (majority class): 0.5542 on 1900 rows; actual up-rate 0.5542.
 
 **As deployed** (logistic_regression, test period):
 
 | Fit | Test bal-acc | Test AUC | Calls UP | Independent events |
 |---|---|---|---|---|
-| Frozen, trained through 2024-01-01 | 0.4885 | 0.5165 | 36.6% | 93 |
-| Refit daily (467 separate models) | 0.4836 | 0.4851 | 55.2% | 93 |
+| Frozen, trained through 2024-01-01 | 0.4909 | 0.5215 | 35.9% | 95 |
+| Refit daily (475 separate models) | 0.4901 | 0.4928 | 54.6% | 95 |
 
-Up-rate over these days: 0.557. Days where all four ETF calls were right: 22.5%; all four wrong: 23.6% -- the four move together, so a day is closer to one event than four.
+Up-rate over these days: 0.554. Days where all four ETF calls were right: 23.4%; all four wrong: 23.4% -- the four move together, so a day is closer to one event than four.
 
 ## 20D horizon
 
-Independent events (overlapping windows and four correlated ETFs collapsed): **train 260, val 39, test 22**. Validation spans 800 sessions to hold a comparable number of events at this horizon.
+Independent events (overlapping windows and four correlated ETFs collapsed): **train 260, val 39, test 23**. Validation spans 800 sessions to hold a comparable number of events at this horizon.
 
 | Model | Thresh | Test acc | vs baseline | Test bal-acc | Calls UP | Test AUC |
 |---|---|---|---|---|---|---|
-| logistic_regression | 0.480 | 0.4159 | -0.2218 | 0.5190 | 13.1% | 0.4794 |
-| random_forest | 0.490 | 0.3988 | -0.2389 | 0.5230 | 5.5% ⚠ | 0.5012 |
-| lightgbm | 0.250 | 0.5265 | -0.1112 | 0.4682 | 70.3% | 0.4549 |
-| xgboost **(selected)** | 0.500 | 0.4663 | -0.1715 | 0.4872 | 42.0% | 0.5207 |
+| logistic_regression | 0.480 | 0.4261 | -0.2005 | 0.5215 | 12.9% | 0.4680 |
+| random_forest | 0.490 | 0.4065 | -0.2201 | 0.5200 | 5.7% ⚠ | 0.4921 |
+| lightgbm | 0.250 | 0.5174 | -0.1092 | 0.4623 | 70.8% | 0.4379 |
+| xgboost **(selected)** | 0.500 | 0.4641 | -0.1625 | 0.4821 | 42.4% | 0.5163 |
 
-Test baseline (majority class): 0.6377 on 1808 rows; actual up-rate 0.6377.
+Test baseline (majority class): 0.6266 on 1840 rows; actual up-rate 0.6266.
 
 **As deployed** (xgboost, test period):
 
 | Fit | Test bal-acc | Test AUC | Calls UP | Independent events |
 |---|---|---|---|---|
-| Frozen, trained through 2021-10-25 | 0.4872 | 0.5207 | 42.0% | 22 |
-| Refit daily (452 separate models) | 0.4007 | 0.4127 | 60.0% | 22 |
+| Frozen, trained through 2021-10-25 | 0.4821 | 0.5163 | 42.4% | 23 |
+| Refit daily (460 separate models) | 0.4002 | 0.4104 | 60.3% | 23 |
 
-Up-rate over these days: 0.638. Days where all four ETF calls were right: 23.2%; all four wrong: 39.4% -- the four move together, so a day is closer to one event than four.
+Up-rate over these days: 0.627. Days where all four ETF calls were right: 23.3%; all four wrong: 40.0% -- the four move together, so a day is closer to one event than four.
